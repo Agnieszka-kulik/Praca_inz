@@ -4,6 +4,9 @@ Zawiera wszystkie pliki potrzebne do uruchomienia symulacji
 
 * ros2_px4_ws
 Zawiera pliki pozwalające na komunikację z symulacją.
+Opis tych plików znajduje się: <br>
+
+ros2_px4_ws/src/drone_controller/drone_controller/readme.md
 
 
 
