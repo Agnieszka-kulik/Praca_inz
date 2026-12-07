@@ -1,0 +1,13 @@
+# Target labels
+ uclient
+# Source files and their labels
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/uclient
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/uclient.rule
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/uclient-complete.rule
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/src/uclient-stamp/uclient-build.rule
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/src/uclient-stamp/uclient-configure.rule
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/src/uclient-stamp/uclient-download.rule
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/src/uclient-stamp/uclient-install.rule
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/src/uclient-stamp/uclient-mkdir.rule
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/src/uclient-stamp/uclient-patch.rule
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/src/uclient-stamp/uclient-update.rule

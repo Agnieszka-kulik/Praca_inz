@@ -1,0 +1,20 @@
+[0.000000] (-) TimerEvent: {}
+[0.000808] (-) JobUnselected: {'identifier': 'example_executor_with_multiple_modes_cpp'}
+[0.000878] (-) JobUnselected: {'identifier': 'example_global_navigation_cpp'}
+[0.000967] (-) JobUnselected: {'identifier': 'example_local_navigation_cpp'}
+[0.001021] (-) JobUnselected: {'identifier': 'example_mode_fw_attitude_cpp'}
+[0.001083] (-) JobUnselected: {'identifier': 'example_mode_goto_cpp'}
+[0.001155] (-) JobUnselected: {'identifier': 'example_mode_goto_global_cpp'}
+[0.001914] (-) JobUnselected: {'identifier': 'example_mode_goto_py'}
+[0.001966] (-) JobUnselected: {'identifier': 'example_mode_manual_cpp'}
+[0.001997] (-) JobUnselected: {'identifier': 'example_mode_mission_cpp'}
+[0.002021] (-) JobUnselected: {'identifier': 'example_mode_rtl_replacement_cpp'}
+[0.002043] (-) JobUnselected: {'identifier': 'example_mode_vtol_cpp'}
+[0.002065] (-) JobUnselected: {'identifier': 'example_mode_with_executor_cpp'}
+[0.002098] (-) JobUnselected: {'identifier': 'example_mode_with_rclpy_py'}
+[0.002137] (-) JobUnselected: {'identifier': 'example_rover_velocity_mode_cpp'}
+[0.002165] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.002200] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.002232] (-) JobUnselected: {'identifier': 'px4_ros2_cpp'}
+[0.002250] (-) JobUnselected: {'identifier': 'px4_ros2_py'}
+[0.002280] (-) EventReactorShutdown: {}

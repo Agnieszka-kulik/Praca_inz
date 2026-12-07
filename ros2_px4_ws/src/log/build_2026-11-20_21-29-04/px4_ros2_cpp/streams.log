@@ -1,0 +1,64 @@
+[0.764s] Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_ros2_cpp': AMENT_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/user_linux/praca_inz/ros2_px4_ws/src/px4-ros2-interface-lib/px4_ros2_cpp -DCMAKE_INSTALL_PREFIX=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_ros2_cpp
+[1.247s] -- The C compiler identification is GNU 13.3.0
+[3.335s] -- The CXX compiler identification is GNU 13.3.0
+[4.662s] -- Detecting C compiler ABI info
+[5.376s] -- Detecting C compiler ABI info - done
+[5.394s] -- Check for working C compiler: /usr/bin/cc - skipped
+[5.396s] -- Detecting C compile features
+[5.398s] -- Detecting C compile features - done
+[5.616s] -- Detecting CXX compiler ABI info
+[6.350s] -- Detecting CXX compiler ABI info - done
+[6.365s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[6.365s] -- Detecting CXX compile features
+[6.366s] -- Detecting CXX compile features - done
+[6.433s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[6.858s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[7.311s] -- Found ament_index_cpp: 1.8.2 (/opt/ros/jazzy/share/ament_index_cpp/cmake)
+[7.328s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[7.743s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[7.787s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[7.846s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[7.903s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.129s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[8.142s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[8.376s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[8.762s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[8.970s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.447s] -- Found px4_msgs: 1.17.0 (/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/cmake)
+[9.500s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[9.524s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[9.808s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[9.819s] -- Found ament_cmake_gtest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[10.139s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[10.162s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[11.018s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[11.021s] -- Found Threads: TRUE  
+[11.067s] -- Added test 'copyright' to check source files copyright and LICENSE
+[11.115s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[11.116s] -- Configured cppcheck include dirs: /home/user_linux/praca_inz/ros2_px4_ws/src/px4-ros2-interface-lib/px4_ros2_cpp/include
+[11.117s] -- Configured cppcheck exclude dirs and/or files: 
+[11.143s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[11.143s] -- Configured cpplint exclude dirs and/or files: 
+[11.157s] -- Added test 'lint_cmake' to check CMake code style
+[11.186s] -- Added test 'uncrustify' to check C / C++ code style
+[11.186s] -- Configured uncrustify additional arguments: 
+[11.194s] -- Added test 'xmllint' to check XML markup files
+[11.204s] -- Configuring done (10.4s)
+[11.369s] -- Generating done (0.1s)
+[11.389s] -- Build files have been written to: /home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_ros2_cpp
+[11.426s] Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_ros2_cpp' returned '0': AMENT_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/user_linux/praca_inz/ros2_px4_ws/src/px4-ros2-interface-lib/px4_ros2_cpp -DCMAKE_INSTALL_PREFIX=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_ros2_cpp
+[11.429s] Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_ros2_cpp': AMENT_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_ros2_cpp -- -j8 -l8
+[11.541s] [  1%] [34m[1mGenerating px4_all_messages.hpp using empy[0m
+[11.543s] [  4%] [32mBuilding CXX object CMakeFiles/unit_utils.dir/test/unit/utils/util.cpp.o[0m
+[11.543s] [  4%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[11.543s] [  5%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[11.977s] [  5%] Built target generate_px4_header
+[720.136s] gmake[2]: *** [CMakeFiles/px4_ros2_cpp.dir/build.make:807: CMakeFiles/px4_ros2_cpp.dir/depend] Interrupt
+[720.150s] gmake[2]: *** [gtest/CMakeFiles/gtest_main.dir/build.make:76: gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o] Interrupt
+[720.150s] gmake[2]: *** [CMakeFiles/unit_utils.dir/build.make:76: CMakeFiles/unit_utils.dir/test/unit/utils/util.cpp.o] Interrupt
+[720.150s] gmake[2]: *** [gtest/CMakeFiles/gtest.dir/build.make:76: gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o] Interrupt
+[720.150s] gmake[1]: *** [CMakeFiles/Makefile2:352: gtest/CMakeFiles/gtest_main.dir/all] Interrupt
+[720.151s] gmake[1]: *** [CMakeFiles/Makefile2:271: CMakeFiles/unit_utils.dir/all] Interrupt
+[720.151s] gmake[1]: *** [CMakeFiles/Makefile2:326: gtest/CMakeFiles/gtest.dir/all] Interrupt
+[720.151s] gmake[1]: *** [CMakeFiles/Makefile2:189: CMakeFiles/px4_ros2_cpp.dir/all] Interrupt
+[720.151s] gmake: *** [Makefile:146: all] Interrupt

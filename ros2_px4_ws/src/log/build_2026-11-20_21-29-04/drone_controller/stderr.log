@@ -1,0 +1,5 @@
+  File "/home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller/sensor_interface.py", line 13
+    self.yaw_rate = 
+                    ^
+SyntaxError: invalid syntax
+

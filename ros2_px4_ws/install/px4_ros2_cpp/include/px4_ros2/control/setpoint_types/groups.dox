@@ -1,0 +1,19 @@
+/*!
+\defgroup setpoint_types Setpoint Types
+\ingroup control
+*/
+
+/*!
+\defgroup setpoint_types_experimental Experimental
+\ingroup setpoint_types
+*/
+
+/*!
+\defgroup setpoint_types_surface_vehicle Surface Vehicle
+\ingroup setpoint_types
+\brief Setpoint types for surface vehicles, i.e. rovers and boats.
+
+These setpoint types are shared between all surface vehicle types (rovers and boats).
+Some parameters only apply to a subset of vehicles (e.g. lateral speed to omnidirectional vehicles),
+which is noted in the parameter description.
+*/

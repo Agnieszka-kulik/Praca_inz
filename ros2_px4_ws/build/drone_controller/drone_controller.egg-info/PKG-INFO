@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: drone-controller
+Version: 0.0.0
+Summary: Cascade yaw PID controller for PX4
+Maintainer: user_linux
+Maintainer-email: user_linux@todo.todo
+License: TODO

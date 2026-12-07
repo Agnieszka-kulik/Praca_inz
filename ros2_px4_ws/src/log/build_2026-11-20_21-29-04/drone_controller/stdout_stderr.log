@@ -1,0 +1,47 @@
+running egg_info
+creating ../build/drone_controller/drone_controller.egg-info
+writing ../build/drone_controller/drone_controller.egg-info/PKG-INFO
+writing dependency_links to ../build/drone_controller/drone_controller.egg-info/dependency_links.txt
+writing requirements to ../build/drone_controller/drone_controller.egg-info/requires.txt
+writing top-level names to ../build/drone_controller/drone_controller.egg-info/top_level.txt
+writing manifest file '../build/drone_controller/drone_controller.egg-info/SOURCES.txt'
+reading manifest file '../build/drone_controller/drone_controller.egg-info/SOURCES.txt'
+writing manifest file '../build/drone_controller/drone_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build
+creating /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib
+creating /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller
+copying drone_controller/pid.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller
+copying drone_controller/controller.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller
+copying drone_controller/__init__.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller
+copying drone_controller/px4_interface.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller
+copying drone_controller/sensor_interface.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller
+running install
+running install_lib
+creating /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller
+copying /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller/pid.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller
+copying /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller/controller.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller
+copying /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller/__init__.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller
+copying /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller/px4_interface.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller
+copying /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build/lib/drone_controller/sensor_interface.py -> /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller
+byte-compiling /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller/pid.py to pid.cpython-312.pyc
+byte-compiling /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller/controller.py to controller.cpython-312.pyc
+byte-compiling /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller/px4_interface.py to px4_interface.cpython-312.pyc
+byte-compiling /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller/sensor_interface.py to sensor_interface.cpython-312.pyc
+  File "/home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller/sensor_interface.py", line 13
+    self.yaw_rate = 
+                    ^
+SyntaxError: invalid syntax
+
+running install_data
+creating /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/share/ament_index
+creating /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/share/ament_index/resource_index
+creating /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/share/ament_index/resource_index/packages
+copying resource/drone_controller -> /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/share/ament_index/resource_index/packages
+copying package.xml -> /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/share/drone_controller
+running install_egg_info
+Copying ../build/drone_controller/drone_controller.egg-info to /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone_controller-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/install.log'

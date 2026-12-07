@@ -1,0 +1,13 @@
+# Target labels
+ spdlog
+# Source files and their labels
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/CMakeFiles/spdlog
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/CMakeFiles/spdlog.rule
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/CMakeFiles/spdlog-complete.rule
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/spdlog/src/spdlog-stamp/spdlog-build.rule
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/spdlog/src/spdlog-stamp/spdlog-configure.rule
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/spdlog/src/spdlog-stamp/spdlog-download.rule
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/spdlog/src/spdlog-stamp/spdlog-install.rule
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/spdlog/src/spdlog-stamp/spdlog-mkdir.rule
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/spdlog/src/spdlog-stamp/spdlog-patch.rule
+/home/user_linux/praca_inz/ros2_px4_ws/build/microxrcedds_agent/spdlog/src/spdlog-stamp/spdlog-update.rule

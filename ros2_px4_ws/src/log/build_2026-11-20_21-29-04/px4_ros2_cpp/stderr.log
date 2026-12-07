@@ -1,0 +1,9 @@
+gmake[2]: *** [CMakeFiles/px4_ros2_cpp.dir/build.make:807: CMakeFiles/px4_ros2_cpp.dir/depend] Interrupt
+gmake[2]: *** [gtest/CMakeFiles/gtest_main.dir/build.make:76: gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o] Interrupt
+gmake[2]: *** [CMakeFiles/unit_utils.dir/build.make:76: CMakeFiles/unit_utils.dir/test/unit/utils/util.cpp.o] Interrupt
+gmake[2]: *** [gtest/CMakeFiles/gtest.dir/build.make:76: gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:352: gtest/CMakeFiles/gtest_main.dir/all] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:271: CMakeFiles/unit_utils.dir/all] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:326: gtest/CMakeFiles/gtest.dir/all] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:189: CMakeFiles/px4_ros2_cpp.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

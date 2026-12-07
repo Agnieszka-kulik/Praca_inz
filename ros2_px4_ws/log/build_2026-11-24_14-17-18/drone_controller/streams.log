@@ -1,0 +1,18 @@
+[6.776s] Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller': AMENT_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/install/px4_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user_linux/praca_inz/ros2_px4_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user_linux/praca_inz/ros2_px4_ws/install/drone_controller/lib/python3.12/site-packages:/home/user_linux/praca_inz/ros2_px4_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller/build --no-deps symlink_data
+[8.490s] running develop
+[9.516s] running egg_info
+[9.603s] writing drone_controller.egg-info/PKG-INFO
+[9.611s] writing dependency_links to drone_controller.egg-info/dependency_links.txt
+[9.612s] writing entry points to drone_controller.egg-info/entry_points.txt
+[9.613s] writing requirements to drone_controller.egg-info/requires.txt
+[9.613s] writing top-level names to drone_controller.egg-info/top_level.txt
+[9.798s] reading manifest file 'drone_controller.egg-info/SOURCES.txt'
+[9.802s] writing manifest file 'drone_controller.egg-info/SOURCES.txt'
+[9.894s] running build_ext
+[9.896s] Creating /home/user_linux/praca_inz/ros2_px4_ws/install/drone_controller/lib/python3.12/site-packages/drone-controller.egg-link (link to .)
+[9.903s] Installing controller script to /home/user_linux/praca_inz/ros2_px4_ws/install/drone_controller/lib/drone_controller
+[9.903s] Installing yaw_plot script to /home/user_linux/praca_inz/ros2_px4_ws/install/drone_controller/lib/drone_controller
+[9.903s] 
+[9.905s] Installed /home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller
+[9.905s] running symlink_data
+[10.043s] Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller' returned '0': AMENT_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user_linux/praca_inz/ros2_px4_ws/install/px4_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user_linux/praca_inz/ros2_px4_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user_linux/praca_inz/ros2_px4_ws/install/drone_controller/lib/python3.12/site-packages:/home/user_linux/praca_inz/ros2_px4_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller/build --no-deps symlink_data

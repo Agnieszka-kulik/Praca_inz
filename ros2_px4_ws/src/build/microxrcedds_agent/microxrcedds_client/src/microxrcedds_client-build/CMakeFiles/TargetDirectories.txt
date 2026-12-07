@@ -1,0 +1,7 @@
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/microxrcedds_client.dir
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/edit_cache.dir
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/rebuild_cache.dir
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/list_install_components.dir
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/install.dir
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/install/local.dir
+/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/install/strip.dir

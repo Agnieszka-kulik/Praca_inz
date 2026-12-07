@@ -1,0 +1,31 @@
+# Uruchomienie: ros2 run drone_controller yaw_node --ros-args --params-file config/controller_params.yaml
+# Wartosci z yaw_kaskada.m (Izz = 0.044 kg*m^2, wc = 6 rad/s, Ts_rate = 4 ms, Ts_angle = 20 ms)
+yaw_controller:
+  ros__parameters:
+    rate_loop_hz: 250.0
+    angle_loop_hz: 50.0
+    heartbeat_hz: 50.0
+
+    max_yaw_rate: 1.5        # rad/s
+    max_torque: 0.1166       # Nm  (Tyaw_max ~0.233 Nm / HEADROOM 2)
+
+    angle_pid:
+      kp: 1.2
+      ki: 0.0
+      kd: 0.0
+
+    rate_pid:
+      kp: 0.264
+      ki: 0.396
+      kd: 0.0
+
+    # Interfejs PX4
+    torque_scale_nm: 0.23    # Nm odpowiadajace znormalizowanej wartosci 1.0 - ZIDENTYFIKUJ
+    max_torque_norm: 0.6     # twardy bezpiecznik (>= max_torque / torque_scale_nm)
+    thrust: 0.5              # znormalizowany ciag [0..1] - USTAW (np. ciag zawisu)
+    publish_heartbeat: true
+    auto_engage: false       # true: samo przelaczy w offboard i uzbroi
+    enable_control: false    # wlaczanie przez serwis /yaw_controller/enable
+
+    rate_source: sensor_combined   # albo: angular_velocity
+    sensor_timeout: 0.1

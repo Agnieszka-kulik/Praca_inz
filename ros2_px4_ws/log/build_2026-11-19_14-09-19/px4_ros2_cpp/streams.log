@@ -1,0 +1,250 @@
+[0.320s] Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user_linux/praca_inz/ros2_px4_ws/src/px4-ros2-interface-lib/px4_ros2_cpp -DCMAKE_INSTALL_PREFIX=/home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp
+[0.592s] -- The C compiler identification is GNU 13.3.0
+[1.913s] -- The CXX compiler identification is GNU 13.3.0
+[3.163s] -- Detecting C compiler ABI info
+[3.680s] -- Detecting C compiler ABI info - done
+[3.694s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.694s] -- Detecting C compile features
+[3.695s] -- Detecting C compile features - done
+[3.892s] -- Detecting CXX compiler ABI info
+[4.429s] -- Detecting CXX compiler ABI info - done
+[4.444s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.444s] -- Detecting CXX compile features
+[4.445s] -- Detecting CXX compile features - done
+[4.453s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.716s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[4.948s] -- Found ament_index_cpp: 1.8.2 (/opt/ros/jazzy/share/ament_index_cpp/cmake)
+[4.959s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[5.312s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[5.347s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[5.383s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.423s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.627s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[5.640s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[5.835s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[6.226s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[6.460s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.920s] -- Found px4_msgs: 1.17.0 (/home/user_linux/praca_inz/ros2_px4_ws/install/px4_msgs/share/px4_msgs/cmake)
+[6.957s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[6.976s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[7.211s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[7.218s] -- Found ament_cmake_gtest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[7.443s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[7.449s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[7.822s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[7.824s] -- Found Threads: TRUE  
+[7.841s] -- Added test 'copyright' to check source files copyright and LICENSE
+[7.861s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[7.861s] -- Configured cppcheck include dirs: /home/user_linux/praca_inz/ros2_px4_ws/src/px4-ros2-interface-lib/px4_ros2_cpp/include
+[7.862s] -- Configured cppcheck exclude dirs and/or files: 
+[7.881s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[7.881s] -- Configured cpplint exclude dirs and/or files: 
+[7.890s] -- Added test 'lint_cmake' to check CMake code style
+[7.910s] -- Added test 'uncrustify' to check C / C++ code style
+[7.911s] -- Configured uncrustify additional arguments: 
+[7.915s] -- Added test 'xmllint' to check XML markup files
+[7.920s] -- Configuring done (7.6s)
+[8.016s] -- Generating done (0.1s)
+[8.031s] -- Build files have been written to: /home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp
+[8.053s] Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user_linux/praca_inz/ros2_px4_ws/src/px4-ros2-interface-lib/px4_ros2_cpp -DCMAKE_INSTALL_PREFIX=/home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp
+[8.056s] Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp -- -j8 -l8
+[8.153s] [  2%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[8.153s] [  2%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[8.154s] [  4%] [34m[1mGenerating px4_all_messages.hpp using empy[0m
+[8.154s] [  5%] [32mBuilding CXX object CMakeFiles/unit_utils.dir/test/unit/utils/util.cpp.o[0m
+[8.258s] [  5%] Built target generate_px4_header
+[8.310s] [  8%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/components/message_compatibility_check.cpp.o[0m
+[8.310s] [  8%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/components/manual_control_input.cpp.o[0m
+[8.310s] [  9%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/components/mode_executor.cpp.o[0m
+[8.320s] [ 10%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/components/health_and_arming_checks.cpp.o[0m
+[8.323s] [ 12%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/components/mode.cpp.o[0m
+[10.652s] [ 13%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[10.960s] [ 13%] Built target gtest_main
+[10.983s] [ 14%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/components/overrides.cpp.o[0m
+[14.747s] [ 16%] [32m[1mLinking CXX shared library libunit_utils.so[0m
+[15.326s] [ 16%] Built target unit_utils
+[15.348s] [ 17%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/components/registration.cpp.o[0m
+[19.984s] [ 18%] [32m[1mLinking CXX static library libgtest.a[0m
+[20.382s] [ 18%] Built target gtest
+[20.407s] [ 20%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/components/wait_for_fmu.cpp.o[0m
+[36.012s] [ 21%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/peripheral_actuators.cpp.o[0m
+[36.673s] [ 22%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/direct_actuators.cpp.o[0m
+[37.593s] [ 24%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/attitude.cpp.o[0m
+[47.330s] [ 25%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/rates.cpp.o[0m
+[49.915s] [ 27%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/trajectory.cpp.o[0m
+[49.974s] [ 28%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/fixedwing/lateral_longitudinal.cpp.o[0m
+[51.962s] [ 29%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/multicopter/goto.cpp.o[0m
+[52.993s] [ 31%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/vtol.cpp.o[0m
+[53.131s] [ 32%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/mission/actions/default_actions.cpp.o[0m
+[53.188s] [ 33%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/mission/mission.cpp.o[0m
+[61.309s] [ 35%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/mission/mission_executor.cpp.o[0m
+[64.980s] [ 36%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/mission/trajectory/multicopter/waypoint_trajectory_executor.cpp.o[0m
+[81.134s] [ 37%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/odometry/global_position.cpp.o[0m
+[81.135s] [ 39%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/odometry/attitude.cpp.o[0m
+[82.155s] [ 40%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/odometry/odometry.cpp.o[0m
+[82.156s] [ 41%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/odometry/angular_velocity.cpp.o[0m
+[83.183s] [ 43%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/navigation/experimental/local_position_measurement_interface.cpp.o[0m
+[83.186s] [ 44%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/odometry/airspeed.cpp.o[0m
+[84.245s] [ 45%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/navigation/experimental/global_position_measurement_interface.cpp.o[0m
+[104.188s] [ 47%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/surface_vehicle/position.cpp.o[0m
+[111.212s] [ 48%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/surface_vehicle/speed_attitude.cpp.o[0m
+[111.215s] [ 50%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/surface_vehicle/course.cpp.o[0m
+[113.239s] [ 51%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/utils/map_projection_impl.cpp.o[0m
+[113.239s] [ 52%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/utils/geodesic.cpp.o[0m
+[114.266s] [ 54%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/vehicle_state/home_position_setter.cpp.o[0m
+[114.290s] [ 55%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/utils/vehicle_command_sender.cpp.o[0m
+[114.526s] [ 56%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/odometry/local_position.cpp.o[0m
+[115.577s] [ 58%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/surface_vehicle/speed_rate.cpp.o[0m
+[116.436s] [ 59%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/surface_vehicle/speed_steering.cpp.o[0m
+[134.192s] [ 60%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/surface_vehicle/thrust_steering.cpp.o[0m
+[143.956s] [ 62%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/surface_vehicle/thrust_rate.cpp.o[0m
+[153.946s] [ 63%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp.dir/src/control/setpoint_types/experimental/surface_vehicle/thrust_attitude.cpp.o[0m
+[163.542s] [ 64%] [32m[1mLinking CXX shared library libpx4_ros2_cpp.so[0m
+[169.399s] [ 64%] Built target px4_ros2_cpp
+[169.437s] [ 68%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/global_navigation.cpp.o[0m
+[169.438s] [ 68%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/main.cpp.o[0m
+[169.438s] [ 71%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/modes.cpp.o[0m
+[169.438s] [ 71%] [32mBuilding CXX object CMakeFiles/integration_utils.dir/test/integration/util.cpp.o[0m
+[169.439s] [ 71%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/local_navigation.cpp.o[0m
+[169.447s] [ 72%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/mission_execution.cpp.o[0m
+[170.481s] [ 74%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/shared_subscription.cpp.o[0m
+[170.491s] [ 75%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/registration.cpp.o[0m
+[178.602s] [ 77%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/vehicle_command_sender.cpp.o[0m
+[191.240s] [ 78%] [32m[1mLinking CXX shared library libintegration_utils.so[0m
+[191.579s] [ 79%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/wait_set.cpp.o[0m
+[192.630s] [ 81%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/vtol.cpp.o[0m
+[192.992s] [ 82%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/utils/frame_conversion.cpp.o[0m
+[196.357s] [ 82%] Built target integration_utils
+[201.220s] [ 83%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/utils/geometry.cpp.o[0m
+[201.518s] [ 85%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/utils/map_projection_impl.cpp.o[0m
+[205.674s] [ 86%] [32mBuilding CXX object CMakeFiles/px4_ros2_cpp_unit_tests.dir/test/unit/utils/geodesic.cpp.o[0m
+[229.009s] [ 87%] [32m[1mLinking CXX executable px4_ros2_cpp_unit_tests[0m
+[233.938s] [ 87%] Built target px4_ros2_cpp_unit_tests
+[233.979s] [ 89%] [32mBuilding CXX object CMakeFiles/integration_tests.dir/test/integration/local_navigation.cpp.o[0m
+[233.979s] [ 90%] [32mBuilding CXX object CMakeFiles/integration_tests.dir/test/integration/global_navigation.cpp.o[0m
+[233.980s] [ 93%] [32mBuilding CXX object CMakeFiles/integration_tests.dir/test/integration/arming_check.cpp.o[0m
+[233.981s] [ 93%] [32mBuilding CXX object CMakeFiles/integration_tests.dir/test/integration/mode.cpp.o[0m
+[233.981s] [ 94%] [32mBuilding CXX object CMakeFiles/integration_tests.dir/test/integration/mission.cpp.o[0m
+[233.985s] [ 95%] [32mBuilding CXX object CMakeFiles/integration_tests.dir/test/integration/mode_executor.cpp.o[0m
+[233.986s] [ 97%] [32mBuilding CXX object CMakeFiles/integration_tests.dir/test/integration/home_position_setter.cpp.o[0m
+[234.005s] [ 98%] [32mBuilding CXX object CMakeFiles/integration_tests.dir/test/integration/overrides.cpp.o[0m
+[255.393s] [100%] [32m[1mLinking CXX executable integration_tests[0m
+[259.094s] [100%] Built target integration_tests
+[259.123s] Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp -- -j8 -l8
+[259.128s] Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp
+[259.143s] -- Install configuration: ""
+[259.144s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/environment/library_path.sh
+[259.144s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/environment/library_path.dsv
+[259.144s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2
+[259.146s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components
+[259.147s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/health_and_arming_checks.hpp
+[259.147s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/manual_control_input.hpp
+[259.147s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/message_compatibility_check.hpp
+[259.147s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/events.hpp
+[259.147s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/mode.hpp
+[259.148s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/mode_executor.hpp
+[259.148s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/node_with_mode.hpp
+[259.148s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/overrides.hpp
+[259.149s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/groups.dox
+[259.149s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/shared_subscription.hpp
+[259.149s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/components/wait_for_fmu.hpp
+[259.150s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/common
+[259.150s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/common/frame.hpp
+[259.151s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/common/context.hpp
+[259.151s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/common/requirement_flags.hpp
+[259.151s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/common/exception.hpp
+[259.151s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/common/setpoint_base.hpp
+[259.152s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/navigation
+[259.152s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/navigation/experimental
+[259.153s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/navigation/experimental/navigation_interface_base.hpp
+[259.153s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/navigation/experimental/global_position_measurement_interface.hpp
+[259.154s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/navigation/experimental/local_position_measurement_interface.hpp
+[259.154s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/navigation/groups.dox
+[259.155s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control
+[259.156s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/peripheral_actuators.hpp
+[259.157s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/vtol.hpp
+[259.157s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types
+[259.159s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental
+[259.160s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/trajectory.hpp
+[259.160s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/rates.hpp
+[259.160s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/attitude.hpp
+[259.160s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/surface_vehicle
+[259.161s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/surface_vehicle/speed_attitude.hpp
+[259.162s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/surface_vehicle/thrust_rate.hpp
+[259.162s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/surface_vehicle/thrust_steering.hpp
+[259.163s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/surface_vehicle/thrust_attitude.hpp
+[259.163s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/surface_vehicle/course.hpp
+[259.163s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/surface_vehicle/speed_steering.hpp
+[259.164s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/surface_vehicle/position.hpp
+[259.164s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/experimental/surface_vehicle/speed_rate.hpp
+[259.164s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/fixedwing
+[259.165s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/fixedwing/lateral_longitudinal.hpp
+[259.165s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/direct_actuators.hpp
+[259.166s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/groups.dox
+[259.166s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/multicopter
+[259.167s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/setpoint_types/multicopter/goto.hpp
+[259.167s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/control/groups.dox
+[259.168s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/vehicle_state
+[259.168s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/vehicle_state/vtol_status.hpp
+[259.170s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/vehicle_state/land_detected.hpp
+[259.170s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/vehicle_state/home_position_setter.hpp
+[259.170s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/vehicle_state/groups.dox
+[259.171s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/vehicle_state/home_position.hpp
+[259.172s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/vehicle_state/battery.hpp
+[259.172s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/vehicle_state/vehicle_status.hpp
+[259.173s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/third_party
+[259.173s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/third_party/nlohmann
+[259.174s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/third_party/nlohmann/json_fwd.hpp
+[259.175s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/third_party/nlohmann/json.hpp
+[259.176s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/utils
+[259.177s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/utils/frame_conversion.hpp
+[259.177s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/utils/geometry.hpp
+[259.178s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/utils/message_version.hpp
+[259.178s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/utils/vehicle_command_sender.hpp
+[259.178s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/utils/groups.dox
+[259.179s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/utils/visit.hpp
+[259.179s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/utils/geodesic.hpp
+[259.180s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/utils/subscription.hpp
+[259.180s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission
+[259.181s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/mission.hpp
+[259.181s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/actions
+[259.182s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/actions/default_actions.hpp
+[259.182s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/actions/action.hpp
+[259.183s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/actions/groups.dox
+[259.183s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/groups.dox
+[259.183s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/mission_executor.hpp
+[259.183s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/trajectory
+[259.184s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/trajectory/trajectory_executor.hpp
+[259.184s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/trajectory/multicopter
+[259.185s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/trajectory/multicopter/waypoint_trajectory_executor.hpp
+[259.185s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/mission/trajectory/multicopter/groups.dox
+[259.186s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/odometry
+[259.187s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/odometry/odometry.hpp
+[259.187s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/odometry/local_position.hpp
+[259.188s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/odometry/angular_velocity.hpp
+[259.188s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/odometry/airspeed.hpp
+[259.188s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/odometry/groups.dox
+[259.188s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/odometry/global_position.hpp
+[259.189s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/include/px4_ros2/odometry/attitude.hpp
+[259.190s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/lib/libpx4_ros2_cpp.so
+[259.331s] -- Set non-toolchain portion of runtime path of "/home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/lib/libpx4_ros2_cpp.so" to ""
+[259.333s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/ament_index/resource_index/package_run_dependencies/px4_ros2_cpp
+[259.334s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/ament_index/resource_index/parent_prefix_path/px4_ros2_cpp
+[259.334s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/environment/ament_prefix_path.sh
+[259.335s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/environment/ament_prefix_path.dsv
+[259.335s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/environment/path.sh
+[259.335s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/environment/path.dsv
+[259.336s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/local_setup.bash
+[259.336s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/local_setup.sh
+[259.336s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/local_setup.zsh
+[259.336s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/local_setup.dsv
+[259.337s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/package.dsv
+[259.338s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/ament_index/resource_index/packages/px4_ros2_cpp
+[259.339s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/cmake/px4_ros2_cppExport.cmake
+[259.340s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/cmake/px4_ros2_cppExport-noconfig.cmake
+[259.340s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/cmake/ament_cmake_export_targets-extras.cmake
+[259.340s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/cmake/ament_cmake_export_dependencies-extras.cmake
+[259.341s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/cmake/px4_ros2_cppConfig.cmake
+[259.341s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/cmake/px4_ros2_cppConfig-version.cmake
+[259.341s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/install/px4_ros2_cpp/share/px4_ros2_cpp/package.xml
+[259.346s] Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/build/px4_ros2_cpp

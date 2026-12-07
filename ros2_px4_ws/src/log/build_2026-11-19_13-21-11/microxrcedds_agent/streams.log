@@ -1,0 +1,828 @@
+[0.034s] Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user_linux/praca_inz/ros2_px4_ws/src/Micro-XRCE-DDS-Agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent
+[0.372s] -- The C compiler identification is GNU 13.3.0
+[1.465s] -- Detecting C compiler ABI info
+[1.898s] -- Detecting C compiler ABI info - done
+[1.909s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.910s] -- Detecting C compile features
+[1.910s] -- Detecting C compile features - done
+[2.121s] -- The CXX compiler identification is GNU 13.3.0
+[3.144s] -- Detecting CXX compiler ABI info
+[3.621s] -- Detecting CXX compiler ABI info - done
+[3.638s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.638s] -- Detecting CXX compile features
+[3.639s] -- Detecting CXX compile features - done
+[7.309s] -- Configuring done (7.3s)
+[7.317s] -- Generating done (0.0s)
+[7.319s] -- Build files have been written to: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent
+[7.326s] Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user_linux/praca_inz/ros2_px4_ws/src/Micro-XRCE-DDS-Agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent
+[7.328s] Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent -- -j8 -l8
+[7.406s] [  8%] [34m[1mCreating directories for 'microxrcedds_client'[0m
+[7.406s] [  8%] [34m[1mCreating directories for 'spdlog'[0m
+[7.450s] [ 12%] [34m[1mPerforming download step (git clone) for 'microxrcedds_client'[0m
+[7.450s] [ 16%] [34m[1mPerforming download step (git clone) for 'spdlog'[0m
+[7.481s] Cloning into 'spdlog'...
+[7.481s] Cloning into 'microxrcedds_client'...
+[14.944s] HEAD is now at d44dc3f Release v2.4.3
+[15.043s] [ 20%] [34m[1mPerforming update step for 'microxrcedds_client'[0m
+[15.090s] [ 25%] [34m[1mNo patch step for 'microxrcedds_client'[0m
+[15.140s] [ 29%] [34m[1mPerforming configure step for 'microxrcedds_client'[0m
+[15.156s] loading initial cache file /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/tmp/microxrcedds_client-cache-.cmake
+[15.900s] -- The C compiler identification is GNU 13.3.0
+[19.636s] -- Detecting C compiler ABI info
+[20.044s] -- Detecting C compiler ABI info - done
+[20.055s] -- Check for working C compiler: /usr/bin/cc - skipped
+[20.055s] -- Detecting C compile features
+[20.056s] -- Detecting C compile features - done
+[20.253s] -- The CXX compiler identification is GNU 13.3.0
+[22.016s] -- Detecting CXX compiler ABI info
+[22.425s] -- Detecting CXX compiler ABI info - done
+[22.442s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[22.443s] -- Detecting CXX compile features
+[22.443s] -- Detecting CXX compile features - done
+[24.508s] -- Configuring done (9.4s)
+[24.514s] -- Generating done (0.0s)
+[24.515s] -- Build files have been written to: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build
+[24.547s] [ 33%] [34m[1mPerforming build step for 'microxrcedds_client'[0m
+[24.610s] [  6%] [34m[1mCreating directories for 'microcdr'[0m
+[24.650s] [ 12%] [34m[1mPerforming download step (git clone) for 'microcdr'[0m
+[24.681s] Cloning into 'microcdr'...
+[25.572s] HEAD is now at 3d1b177 Release v2.0.1
+[25.667s] [ 18%] [34m[1mPerforming update step for 'microcdr'[0m
+[25.713s] [ 25%] [34m[1mNo patch step for 'microcdr'[0m
+[25.759s] [ 31%] [34m[1mPerforming configure step for 'microcdr'[0m
+[25.777s] loading initial cache file /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/tmp/microcdr-cache-.cmake
+[25.780s] -- Setting build type to 'Release' as none was specified.
+[26.032s] -- The C compiler identification is GNU 13.3.0
+[27.198s] -- Detecting C compiler ABI info
+[27.685s] -- Detecting C compiler ABI info - done
+[27.697s] -- Check for working C compiler: /usr/bin/cc - skipped
+[27.697s] -- Detecting C compile features
+[27.698s] -- Detecting C compile features - done
+[27.921s] -- The CXX compiler identification is GNU 13.3.0
+[28.867s] -- Detecting CXX compiler ABI info
+[29.288s] -- Detecting CXX compiler ABI info - done
+[29.300s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[29.301s] -- Detecting CXX compile features
+[29.301s] -- Detecting CXX compile features - done
+[29.314s] -- Configuring done (3.5s)
+[29.318s] -- Generating done (0.0s)
+[29.319s] -- Build files have been written to: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-build
+[29.352s] [ 37%] [34m[1mPerforming build step for 'microcdr'[0m
+[29.419s] [ 12%] [34m[1mCreating directories for 'ucdr'[0m
+[29.459s] [ 25%] [34m[1mNo download step for 'ucdr'[0m
+[29.500s] [ 37%] [34m[1mNo update step for 'ucdr'[0m
+[29.541s] [ 50%] [34m[1mNo patch step for 'ucdr'[0m
+[29.583s] [ 62%] [34m[1mPerforming configure step for 'ucdr'[0m
+[29.599s] loading initial cache file /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-build/ucdr-prefix/tmp/ucdr-cache-Release.cmake
+[29.613s] -- Configuring done (0.0s)
+[29.621s] -- Generating done (0.0s)
+[29.623s] -- Build files have been written to: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-build
+[29.649s] [ 75%] [34m[1mPerforming build step for 'ucdr'[0m
+[29.716s] [ 83%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/array.c.o[0m
+[29.716s] [ 83%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/sequence.c.o[0m
+[29.716s] [ 83%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/string.c.o[0m
+[29.716s] [ 83%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/common.c.o[0m
+[29.716s] [ 83%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/basic.c.o[0m
+[30.354s] [100%] [32m[1mLinking C shared library libmicrocdr.so[0m
+[30.577s] [100%] Built target microcdr
+[30.617s] [34m[1mNo install step for 'ucdr'[0m
+[30.654s] [34m[1mCompleted 'ucdr'[0m
+[30.706s] Built target ucdr
+[30.747s] [ 43%] [34m[1mPerforming install step for 'microcdr'[0m
+[30.815s] [100%] Built target microcdr
+[30.844s] [36mInstall the project...[0m
+[30.861s] -- Install configuration: "Release"
+[30.862s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0.1
+[30.863s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0
+[30.863s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so
+[30.864s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr
+[30.865s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/microcdr.h
+[30.865s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/visibility.h
+[30.865s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/config.h
+[30.868s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets.cmake
+[30.868s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets-release.cmake
+[30.868s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfig.cmake
+[30.869s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfigVersion.cmake
+[30.902s] [ 50%] [34m[1mCompleted 'microcdr'[0m
+[30.956s] [ 50%] Built target microcdr
+[30.985s] [ 56%] [34m[1mCreating directories for 'uclient'[0m
+[31.029s] [ 62%] [34m[1mNo download step for 'uclient'[0m
+[31.080s] [ 68%] [34m[1mNo update step for 'uclient'[0m
+[31.131s] [ 75%] [34m[1mNo patch step for 'uclient'[0m
+[31.172s] [ 81%] [34m[1mPerforming configure step for 'uclient'[0m
+[31.188s] loading initial cache file /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/tmp/uclient-cache-.cmake
+[31.193s] -- Setting build type to 'Release' as none was specified.
+[31.248s] HEAD is now at eb322062 Bump version to 1.9.2
+[31.356s] [ 37%] [34m[1mPerforming update step for 'spdlog'[0m
+[31.405s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[31.406s] [ 41%] [34m[1mNo patch step for 'spdlog'[0m
+[31.448s] [ 45%] [34m[1mPerforming configure step for 'spdlog'[0m
+[31.464s] loading initial cache file /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/spdlog/tmp/spdlog-cache-.cmake
+[31.650s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[31.651s] -- Found Threads: TRUE  
+[31.657s] -- Configuring done (0.5s)
+[31.662s] -- The CXX compiler identification is GNU 13.3.0
+[31.685s] -- Generating done (0.0s)
+[31.686s] -- Build files have been written to: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build
+[31.721s] [ 87%] [34m[1mPerforming build step for 'uclient'[0m
+[31.798s] [  5%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_best_effort_stream.c.o[0m
+[31.799s] [  5%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_storage.c.o[0m
+[31.799s] [  8%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_best_effort_stream.c.o[0m
+[31.799s] [ 14%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/seq_num.c.o[0m
+[31.799s] [ 14%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_reliable_stream.c.o[0m
+[31.799s] [ 17%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_reliable_stream.c.o[0m
+[31.803s] [ 20%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_id.c.o[0m
+[31.857s] [ 23%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session.c.o[0m
+[31.862s] [ 26%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session_info.c.o[0m
+[31.874s] [ 29%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/submessage.c.o[0m
+[31.878s] [ 32%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/object_id.c.o[0m
+[31.905s] [ 35%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_types.c.o[0m
+[31.938s] [ 38%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_header.c.o[0m
+[31.943s] [ 44%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_subheader.c.o[0m
+[31.943s] [ 44%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/util/time.c.o[0m
+[31.978s] [ 47%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/util/ping.c.o[0m
+[31.996s] [ 50%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/common_create_entities.c.o[0m
+[32.003s] [ 55%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_ref.c.o[0m
+[32.004s] [ 55%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_xml.c.o[0m
+[32.004s] [ 58%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_bin.c.o[0m
+[32.081s] [ 61%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/read_access.c.o[0m
+[32.102s] [ 64%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/write_access.c.o[0m
+[32.114s] [ 67%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/stream_framing/stream_framing_protocol.c.o[0m
+[32.146s] [ 70%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport.c.o[0m
+[32.147s] [ 73%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport_posix.c.o[0m
+[32.202s] [ 76%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/tcp/tcp_transport.c.o[0m
+[32.218s] [ 79%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/tcp/tcp_transport_posix.c.o[0m
+[32.238s] [ 82%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/serial/serial_transport.c.o[0m
+[32.248s] [ 85%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/serial/serial_transport_posix.c.o[0m
+[32.302s] [ 88%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/ip_posix.c.o[0m
+[32.302s] [ 91%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/discovery.c.o[0m
+[32.348s] [ 94%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/transport/udp_transport_datagram_posix.c.o[0m
+[32.364s] [ 97%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/custom/custom_transport.c.o[0m
+[32.685s] [100%] [32m[1mLinking C shared library libmicroxrcedds_client.so[0m
+[32.905s] -- Detecting CXX compiler ABI info
+[32.930s] [100%] Built target microxrcedds_client
+[32.977s] [34m[1mNo install step for 'uclient'[0m
+[33.020s] [34m[1mCompleted 'uclient'[0m
+[33.081s] Built target uclient
+[33.125s] [ 50%] [34m[1mPerforming install step for 'microxrcedds_client'[0m
+[33.216s] [100%] Built target microxrcedds_client
+[33.251s] [36mInstall the project...[0m
+[33.265s] -- Install configuration: "Release"
+[33.267s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/lib/libmicroxrcedds_client.so.2.4.3
+[33.267s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/lib/libmicroxrcedds_client.so.2.4
+[33.268s] -- Set non-toolchain portion of runtime path of "/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/lib/libmicroxrcedds_client.so.2.4.3" to ""
+[33.268s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/lib/libmicroxrcedds_client.so
+[33.268s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client
+[33.270s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile
+[33.270s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/discovery
+[33.271s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/discovery/discovery.h
+[33.271s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/multithread
+[33.272s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/multithread/multithread.h
+[33.272s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport
+[33.273s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/custom
+[33.273s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/custom/custom_transport.h
+[33.274s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip
+[33.275s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/udp
+[33.275s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/udp/udp_transport.h
+[33.276s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/udp/udp_transport_rtems_bsd_net.h
+[33.276s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/udp/udp_transport_freertos_plus_tcp.h
+[33.276s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/udp/udp_transport_windows.h
+[33.277s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/udp/udp_transport_posix_nopoll.h
+[33.277s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/udp/udp_transport_posix.h
+[33.277s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/ip.h
+[33.278s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/tcp
+[33.279s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix_nopoll.h
+[33.279s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/tcp/tcp_transport_windows.h
+[33.280s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix.h
+[33.280s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/tcp/tcp_transport_rtems_bsd_net.h
+[33.280s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/tcp/tcp_transport_freertos_plus_tcp.h
+[33.281s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/ip/tcp/tcp_transport.h
+[33.281s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/can
+[33.282s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/can/can_transport.h
+[33.282s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/can/can_transport_posix.h
+[33.283s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/serial
+[33.283s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/serial/serial_transport.h
+[33.284s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/serial/serial_transport_rtems_bsd_net.h
+[33.285s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/serial/serial_transport_platform.h
+[33.285s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/serial/serial_transport_posix.h
+[33.285s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/stream_framing
+[33.286s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/profile/transport/stream_framing/stream_framing_protocol.h
+[33.287s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/defines.h
+[33.287s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/transport.h
+[33.287s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/util
+[33.288s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/util/ping.h
+[33.288s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/util/time.h
+[33.289s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/visibility.h
+[33.289s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/client.h
+[33.290s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core
+[33.291s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session
+[33.292s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/read_access.h
+[33.292s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/time_sync.h
+[33.292s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/stream
+[33.293s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/stream/input_reliable_stream.h
+[33.294s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/stream/seq_num.h
+[33.294s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/stream/output_reliable_stream.h
+[33.294s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/stream/stream_id.h
+[33.295s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/stream/reliable_stream.h
+[33.295s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/stream/output_best_effort_stream.h
+[33.295s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/stream/input_best_effort_stream.h
+[33.296s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/stream/stream_storage.h
+[33.296s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/create_entities_bin.h
+[33.296s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/common_create_entities.h
+[33.297s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/session.h
+[33.297s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/session_info.h
+[33.297s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/write_access.h
+[33.298s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/object_id.h
+[33.298s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/create_entities_ref.h
+[33.298s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/session/create_entities_xml.h
+[33.299s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/type
+[33.300s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/type/xrce_types.h
+[33.300s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/communication
+[33.301s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/core/communication/communication.h
+[33.301s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/include/uxr/client/config.h
+[33.303s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/share/microxrcedds_client/cmake/microxrcedds_clientTargets.cmake
+[33.304s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/share/microxrcedds_client/cmake/microxrcedds_clientTargets-release.cmake
+[33.304s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/share/microxrcedds_client/cmake/microxrcedds_clientConfig.cmake
+[33.304s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/share/microxrcedds_client/cmake/microxrcedds_clientConfigVersion.cmake
+[33.305s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1
+[33.305s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/lib
+[33.306s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/lib/libmicrocdr.so.2.0
+[33.307s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/lib/libmicrocdr.so.2.0.1
+[33.307s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/lib/libmicrocdr.so
+[33.307s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/include
+[33.307s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/include/ucdr
+[33.308s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/include/ucdr/config.h
+[33.308s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/include/ucdr/microcdr.h
+[33.309s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/include/ucdr/visibility.h
+[33.309s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/share
+[33.309s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/share/microcdr
+[33.310s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/share/microcdr/cmake
+[33.311s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/share/microcdr/cmake/microcdrConfig.cmake
+[33.311s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/share/microcdr/cmake/microcdrConfigVersion.cmake
+[33.311s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/share/microcdr/cmake/microcdrTargets.cmake
+[33.311s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.3/..//microcdr-2.0.1/share/microcdr/cmake/microcdrTargets-release.cmake
+[33.341s] [ 54%] [34m[1mCompleted 'microxrcedds_client'[0m
+[33.346s] -- Detecting CXX compiler ABI info - done
+[33.358s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[33.358s] -- Detecting CXX compile features
+[33.359s] -- Detecting CXX compile features - done
+[33.360s] -- Build spdlog: 1.9.2
+[33.365s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[33.392s] [ 54%] Built target microxrcedds_client
+[33.630s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[33.631s] -- Found Threads: TRUE  
+[33.631s] -- Build type: Release
+[33.632s] -- Generating example(s)
+[33.634s] -- Generating install
+[33.647s] -- Configuring done (2.2s)
+[33.659s] -- Generating done (0.0s)
+[33.660s] -- Build files have been written to: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/spdlog/src/spdlog-build
+[33.688s] [ 58%] [34m[1mPerforming build step for 'spdlog'[0m
+[33.757s] [ 20%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/async.cpp.o[0m
+[33.757s] [ 20%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/color_sinks.cpp.o[0m
+[33.757s] [ 30%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/spdlog.cpp.o[0m
+[33.764s] [ 50%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/fmt.cpp.o[0m
+[33.764s] [ 50%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/cfg.cpp.o[0m
+[33.767s] [ 60%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o[0m
+[33.769s] [ 70%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/file_sinks.cpp.o[0m
+[42.982s] [ 80%] [32m[1mLinking CXX static library libspdlog.a[0m
+[43.188s] [ 80%] Built target spdlog
+[43.224s] [ 90%] [32mBuilding CXX object example/CMakeFiles/example.dir/example.cpp.o[0m
+[47.924s] [100%] [32m[1mLinking CXX executable example[0m
+[48.182s] [100%] Built target example
+[48.226s] [ 62%] [34m[1mPerforming install step for 'spdlog'[0m
+[48.305s] [ 80%] Built target spdlog
+[48.341s] [100%] Built target example
+[48.368s] [36mInstall the project...[0m
+[48.381s] -- Install configuration: "Release"
+[48.382s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include
+[48.382s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog
+[48.383s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter-inl.h
+[48.383s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/cfg
+[48.383s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/cfg/argv.h
+[48.384s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/cfg/env.h
+[48.384s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers.h
+[48.384s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers-inl.h
+[48.384s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details
+[48.385s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer.h
+[48.385s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool.h
+[48.385s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg.h
+[48.386s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client.h
+[48.386s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/console_globals.h
+[48.386s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/null_mutex.h
+[48.386s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/registry-inl.h
+[48.387s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg-inl.h
+[48.387s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer.h
+[48.387s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/os.h
+[48.387s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/windows_include.h
+[48.388s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer-inl.h
+[48.388s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper-inl.h
+[48.388s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client-windows.h
+[48.388s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer-inl.h
+[48.389s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/fmt_helper.h
+[48.389s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/registry.h
+[48.389s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/circular_q.h
+[48.389s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool-inl.h
+[48.389s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper.h
+[48.390s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/synchronous_factory.h
+[48.390s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/mpmc_blocking_q.h
+[48.391s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/os-inl.h
+[48.391s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker.h
+[48.391s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker-inl.h
+[48.391s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/formatter.h
+[48.391s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fwd.h
+[48.391s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/async_logger.h
+[48.392s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/logger-inl.h
+[48.392s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/spdlog.h
+[48.392s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks
+[48.393s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/systemd_sink.h
+[48.393s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/syslog_sink.h
+[48.393s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink-inl.h
+[48.394s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/dup_filter_sink.h
+[48.394s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/mongo_sink.h
+[48.394s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/android_sink.h
+[48.395s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink.h
+[48.395s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/msvc_sink.h
+[48.395s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/null_sink.h
+[48.395s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/hourly_file_sink.h
+[48.396s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink.h
+[48.396s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/win_eventlog_sink.h
+[48.396s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks-inl.h
+[48.396s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/qt_sinks.h
+[48.397s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink-inl.h
+[48.397s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink.h
+[48.397s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/dist_sink.h
+[48.397s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/ostream_sink.h
+[48.398s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/tcp_sink.h
+[48.398s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink-inl.h
+[48.398s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/daily_file_sink.h
+[48.399s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink-inl.h
+[48.399s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/ringbuffer_sink.h
+[48.399s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink-inl.h
+[48.399s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink.h
+[48.400s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink.h
+[48.400s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink.h
+[48.400s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks.h
+[48.401s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks-inl.h
+[48.401s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink-inl.h
+[48.401s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks.h
+[48.401s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/logger.h
+[48.402s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/stopwatch.h
+[48.402s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/version.h
+[48.402s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/tweakme.h
+[48.403s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/async.h
+[48.403s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter.h
+[48.403s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt
+[48.404s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/compile.h
+[48.404s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bin_to_hex.h
+[48.404s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/xchar.h
+[48.405s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/chrono.h
+[48.405s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/fmt.h
+[48.405s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/ostr.h
+[48.405s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/async_logger-inl.h
+[48.406s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/spdlog-inl.h
+[48.406s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/common-inl.h
+[48.406s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/common.h
+[48.407s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/lib/libspdlog.a
+[48.409s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled/
+[48.410s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//compile.h
+[48.410s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//core.h
+[48.410s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//xchar.h
+[48.411s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ranges.h
+[48.411s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format-inl.h
+[48.411s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format.h
+[48.412s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//color.h
+[48.412s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//os.h
+[48.412s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//args.h
+[48.413s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//chrono.h
+[48.413s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//locale.h
+[48.413s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//printf.h
+[48.413s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ostream.h
+[48.414s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/lib/pkgconfig/spdlog.pc
+[48.416s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets.cmake
+[48.416s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+[48.417s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfig.cmake
+[48.417s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigVersion.cmake
+[48.445s] [ 66%] [34m[1mCompleted 'spdlog'[0m
+[48.494s] [ 66%] Built target spdlog
+[48.525s] [ 70%] [34m[1mCreating directories for 'uagent'[0m
+[48.564s] [ 75%] [34m[1mNo download step for 'uagent'[0m
+[48.602s] [ 79%] [34m[1mNo update step for 'uagent'[0m
+[48.640s] [ 83%] [34m[1mNo patch step for 'uagent'[0m
+[48.678s] [ 87%] [34m[1mPerforming configure step for 'uagent'[0m
+[48.691s] loading initial cache file /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent/uagent-prefix/tmp/uagent-cache-.cmake
+[48.700s] -- Setting build type to 'Release' as none was specified.
+[48.735s] -- Found TinyXML2: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[48.831s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[48.836s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[49.097s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[49.098s] -- Found Threads: TRUE  
+[49.107s] -- Configuring done (0.4s)
+[49.141s] -- Generating done (0.0s)
+[49.145s] -- Build files have been written to: /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent
+[49.174s] [ 91%] [34m[1mPerforming build step for 'uagent'[0m
+[49.244s] [  8%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o[0m
+[49.244s] [  8%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o[0m
+[49.244s] [ 10%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o[0m
+[49.244s] [ 10%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o[0m
+[49.245s] [  8%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o[0m
+[49.250s] [ 14%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o[0m
+[49.250s] [ 14%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o[0m
+[49.258s] [ 16%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o[0m
+[51.425s] [ 18%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o[0m
+[51.505s] [ 20%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o[0m
+[51.671s] [ 22%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o[0m
+[53.500s] [ 24%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o[0m
+[56.970s] [ 26%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o[0m
+[57.596s] [ 28%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o[0m
+[58.442s] [ 30%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o[0m
+[58.643s] [ 32%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o[0m
+[59.713s] [ 34%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o[0m
+[60.044s] [ 36%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o[0m
+[60.321s] [ 38%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o[0m
+[60.785s] [ 40%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o[0m
+[61.305s] [ 42%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o[0m
+[64.134s] [ 44%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o[0m
+[64.210s] [ 46%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o[0m
+[64.491s] [ 48%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o[0m
+[65.627s] [ 50%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o[0m
+[66.474s] [ 52%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o[0m
+[66.557s] [ 54%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o[0m
+[69.325s] [ 56%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o[0m
+[70.067s] [ 58%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o[0m
+[71.382s] [ 60%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o[0m
+[72.267s] [ 62%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o[0m
+[72.327s] [ 64%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o[0m
+[72.426s] [ 66%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o[0m
+[75.521s] [ 68%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o[0m
+[75.618s] [ 70%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/p2p/AgentDiscovererLinux.cpp.o[0m
+[75.671s] [ 72%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o[0m
+[75.686s] [ 74%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o[0m
+[77.147s] [ 76%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o[0m
+[77.797s] [ 78%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o[0m
+[78.120s] [ 80%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o[0m
+[78.237s] [ 82%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o[0m
+[78.541s] [ 84%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o[0m
+[78.775s] [ 86%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/ced/CedEntities.cpp.o[0m
+[80.977s] [ 88%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/ced/CedMiddleware.cpp.o[0m
+[81.442s] [ 90%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/p2p/AgentDiscoverer.cpp.o[0m
+[81.800s] [ 92%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/p2p/InternalClientManager.cpp.o[0m
+[82.094s] [ 94%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/p2p/InternalClient.cpp.o[0m
+[89.953s] [ 96%] [32m[1mLinking CXX shared library libmicroxrcedds_agent.so[0m
+[90.534s] [ 96%] Built target microxrcedds_agent
+[90.568s] [ 98%] [32mBuilding CXX object CMakeFiles/MicroXRCEAgent.dir/microxrce_agent.cpp.o[0m
+[92.063s] [100%] [32m[1mLinking CXX executable MicroXRCEAgent[0m
+[92.445s] [100%] Built target MicroXRCEAgent
+[92.484s] [34m[1mNo install step for 'uagent'[0m
+[92.521s] [34m[1mCompleted 'uagent'[0m
+[92.571s] Built target uagent
+[92.587s] Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent -- -j8 -l8
+[92.589s] Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent
+[92.602s] -- Install configuration: "Release"
+[92.604s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so.2.4.3
+[92.609s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so.2.4
+[92.610s] -- Set non-toolchain portion of runtime path of "/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so.2.4.3" to ""
+[92.610s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so
+[92.610s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent
+[92.612s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/processor
+[92.612s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/processor/Processor.hpp
+[92.612s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/datareader
+[92.613s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/datareader/DataReader.hpp
+[92.613s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/Root.hpp
+[92.613s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/topic
+[92.614s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/topic/Topic.hpp
+[92.614s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/message
+[92.615s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/message/OutputMessage.hpp
+[92.615s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/message/InputMessage.hpp
+[92.616s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/message/Packet.hpp
+[92.616s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/object
+[92.617s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/object/XRCEObject.hpp
+[92.617s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/Agent.hpp
+[92.618s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/participant
+[92.618s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/participant/Participant.hpp
+[92.618s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/replier
+[92.619s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/replier/Replier.hpp
+[92.619s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/p2p
+[92.620s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/p2p/InternalClient.hpp
+[92.620s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/p2p/InternalClientManager.hpp
+[92.620s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/visibility.hpp
+[92.621s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/reader
+[92.621s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/reader/Reader.hpp
+[92.622s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/types
+[92.623s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/types/SubMessageHeader.hpp
+[92.624s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/types/TopicPubSubType.hpp
+[92.624s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/types/Optional.hpp
+[92.624s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/types/XRCETypes.hpp
+[92.625s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/types/MessageHeader.hpp
+[92.626s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/scheduler
+[92.627s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/scheduler/Scheduler.hpp
+[92.627s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/scheduler/PacketScheduler.hpp
+[92.627s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/requester
+[92.628s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/requester/Requester.hpp
+[92.629s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/AgentInstance.hpp
+[92.629s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/client
+[92.630s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/client/session
+[92.631s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/client/session/Session.hpp
+[92.631s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/client/session/SessionInfo.hpp
+[92.631s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/client/session/stream
+[92.632s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/client/session/stream/OutputStream.hpp
+[92.632s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/client/session/stream/InputStream.hpp
+[92.632s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/client/ProxyClient.hpp
+[92.632s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/datawriter
+[92.633s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/datawriter/DataWriter.hpp
+[92.633s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/subscriber
+[92.635s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/subscriber/Subscriber.hpp
+[92.635s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils
+[92.635s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils/SharedMutexPriority.hpp
+[92.636s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils/Time.hpp
+[92.636s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils/SeqNum.hpp
+[92.636s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils/TokenBucket.hpp
+[92.637s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils/ArgumentParser.hpp
+[92.637s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils/Conversion.hpp
+[92.637s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils/Functions.hpp
+[92.637s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils/SharedMutex.hpp
+[92.638s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/utils/Color.hpp
+[92.638s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/logger
+[92.639s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/logger/Logger.hpp
+[92.640s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware
+[92.640s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/fastdds
+[92.641s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp
+[92.641s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp
+[92.642s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/fast
+[92.643s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp
+[92.643s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/fast/FastEntities.hpp
+[92.643s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/ced
+[92.644s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/ced/CedEntities.hpp
+[92.644s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp
+[92.644s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/utils
+[92.645s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/utils/Callbacks.hpp
+[92.646s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/middleware/Middleware.hpp
+[92.646s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport
+[92.647s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/custom
+[92.647s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/custom/CustomAgent.hpp
+[92.648s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/endpoint
+[92.648s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp
+[92.649s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp
+[92.649s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp
+[92.649s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp
+[92.650s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp
+[92.650s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp
+[92.650s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/SessionManager.hpp
+[92.651s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/p2p
+[92.652s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp
+[92.652s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp
+[92.652s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/discovery
+[92.653s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp
+[92.653s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp
+[92.654s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp
+[92.654s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/udp
+[92.655s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp
+[92.655s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp
+[92.655s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp
+[92.655s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp
+[92.655s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/Server.hpp
+[92.656s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/TransportRc.hpp
+[92.656s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/can
+[92.656s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp
+[92.657s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/serial
+[92.657s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp
+[92.657s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp
+[92.658s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp
+[92.658s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp
+[92.658s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h
+[92.658s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp
+[92.659s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/util
+[92.659s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp
+[92.660s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp
+[92.660s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/stream_framing
+[92.661s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp
+[92.661s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/tcp
+[92.661s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp
+[92.662s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp
+[92.662s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp
+[92.663s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp
+[92.663s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp
+[92.663s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp
+[92.664s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/publisher
+[92.664s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/publisher/Publisher.hpp
+[92.666s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake
+[92.666s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake
+[92.668s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/bin/MicroXRCEAgent
+[92.668s] -- Set non-toolchain portion of runtime path of "/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/bin/MicroXRCEAgent" to ""
+[92.668s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/agent/config.hpp
+[92.668s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/LICENSE
+[92.669s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake
+[92.669s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake
+[92.669s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent
+[92.670s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib
+[92.670s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicrocdr.so.2.0
+[92.670s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicrocdr.so.2.0.1
+[92.671s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicrocdr.so
+[92.671s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include
+[92.671s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/ucdr
+[92.671s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/ucdr/config.h
+[92.671s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/ucdr/microcdr.h
+[92.672s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/ucdr/visibility.h
+[92.672s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share
+[92.672s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microcdr
+[92.673s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microcdr/cmake
+[92.673s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microcdr/cmake/microcdrConfig.cmake
+[92.673s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microcdr/cmake/microcdrConfigVersion.cmake
+[92.674s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microcdr/cmake/microcdrTargets.cmake
+[92.674s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microcdr/cmake/microcdrTargets-release.cmake
+[92.674s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent
+[92.675s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib
+[92.675s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicroxrcedds_client.so.2.4.3
+[92.675s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicroxrcedds_client.so.2.4
+[92.676s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libmicroxrcedds_client.so
+[92.676s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include
+[92.676s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr
+[92.676s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client
+[92.676s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/config.h
+[92.676s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile
+[92.677s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/discovery
+[92.677s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/discovery/discovery.h
+[92.678s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/multithread
+[92.678s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/multithread/multithread.h
+[92.678s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport
+[92.679s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/custom
+[92.679s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/custom/custom_transport.h
+[92.680s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip
+[92.680s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp
+[92.681s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport.h
+[92.681s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_rtems_bsd_net.h
+[92.681s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_freertos_plus_tcp.h
+[92.682s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_windows.h
+[92.682s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_posix_nopoll.h
+[92.682s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_posix.h
+[92.682s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/ip.h
+[92.682s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp
+[92.683s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix_nopoll.h
+[92.683s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_windows.h
+[92.684s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix.h
+[92.684s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_rtems_bsd_net.h
+[92.684s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_freertos_plus_tcp.h
+[92.684s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport.h
+[92.685s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/can
+[92.685s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/can/can_transport.h
+[92.686s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/can/can_transport_posix.h
+[92.686s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/serial
+[92.686s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/serial/serial_transport.h
+[92.686s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/serial/serial_transport_rtems_bsd_net.h
+[92.687s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/serial/serial_transport_platform.h
+[92.687s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/serial/serial_transport_posix.h
+[92.687s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/stream_framing
+[92.688s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/profile/transport/stream_framing/stream_framing_protocol.h
+[92.688s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/defines.h
+[92.688s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/transport.h
+[92.688s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/util
+[92.689s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/util/ping.h
+[92.689s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/util/time.h
+[92.689s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/visibility.h
+[92.690s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/client.h
+[92.690s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core
+[92.690s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session
+[92.691s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/read_access.h
+[92.691s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/time_sync.h
+[92.691s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/stream
+[92.692s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/stream/input_reliable_stream.h
+[92.692s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/stream/seq_num.h
+[92.692s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/stream/output_reliable_stream.h
+[92.693s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/stream/stream_id.h
+[92.693s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/stream/reliable_stream.h
+[92.693s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/stream/output_best_effort_stream.h
+[92.693s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/stream/input_best_effort_stream.h
+[92.694s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/stream/stream_storage.h
+[92.694s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/create_entities_bin.h
+[92.694s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/common_create_entities.h
+[92.694s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/session.h
+[92.695s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/session_info.h
+[92.695s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/write_access.h
+[92.695s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/object_id.h
+[92.695s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/create_entities_ref.h
+[92.696s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/session/create_entities_xml.h
+[92.696s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/type
+[92.697s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/type/xrce_types.h
+[92.697s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/communication
+[92.697s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/uxr/client/core/communication/communication.h
+[92.698s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share
+[92.698s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_client
+[92.698s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_client/cmake
+[92.699s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_client/cmake/microxrcedds_clientTargets.cmake
+[92.699s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_client/cmake/microxrcedds_clientConfig.cmake
+[92.699s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_client/cmake/microxrcedds_clientConfigVersion.cmake
+[92.699s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_client/cmake/microxrcedds_clientTargets-release.cmake
+[92.700s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent
+[92.700s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib
+[92.700s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/libspdlog.a
+[92.703s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/pkgconfig
+[92.704s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/pkgconfig/spdlog.pc
+[92.704s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/cmake
+[92.704s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/cmake/spdlog
+[92.705s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+[92.705s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/cmake/spdlog/spdlogConfigTargets.cmake
+[92.706s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/cmake/spdlog/spdlogConfigVersion.cmake
+[92.706s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/cmake/spdlog/spdlogConfig.cmake
+[92.706s] -- Up-to-date: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include
+[92.706s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog
+[92.707s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/pattern_formatter-inl.h
+[92.707s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/cfg
+[92.707s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/cfg/argv.h
+[92.708s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/cfg/env.h
+[92.708s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/cfg/helpers.h
+[92.708s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/cfg/helpers-inl.h
+[92.709s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details
+[92.709s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/backtracer.h
+[92.709s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/thread_pool.h
+[92.709s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/log_msg.h
+[92.710s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/tcp_client.h
+[92.710s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/console_globals.h
+[92.710s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/null_mutex.h
+[92.711s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/registry-inl.h
+[92.711s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/log_msg-inl.h
+[92.711s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/log_msg_buffer.h
+[92.711s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/os.h
+[92.711s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/windows_include.h
+[92.712s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/backtracer-inl.h
+[92.712s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/file_helper-inl.h
+[92.712s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/tcp_client-windows.h
+[92.713s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/log_msg_buffer-inl.h
+[92.713s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/fmt_helper.h
+[92.713s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/registry.h
+[92.714s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/circular_q.h
+[92.714s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/thread_pool-inl.h
+[92.715s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/file_helper.h
+[92.715s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/synchronous_factory.h
+[92.715s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/mpmc_blocking_q.h
+[92.716s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/os-inl.h
+[92.716s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/periodic_worker.h
+[92.716s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/details/periodic_worker-inl.h
+[92.716s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/formatter.h
+[92.717s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fwd.h
+[92.717s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/async_logger.h
+[92.717s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/logger-inl.h
+[92.718s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/spdlog.h
+[92.718s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks
+[92.718s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/systemd_sink.h
+[92.718s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/syslog_sink.h
+[92.719s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/wincolor_sink-inl.h
+[92.719s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/dup_filter_sink.h
+[92.719s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/mongo_sink.h
+[92.720s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/android_sink.h
+[92.720s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/sink.h
+[92.720s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/msvc_sink.h
+[92.720s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/null_sink.h
+[92.721s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/hourly_file_sink.h
+[92.721s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/ansicolor_sink.h
+[92.721s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/win_eventlog_sink.h
+[92.721s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/stdout_color_sinks-inl.h
+[92.722s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/qt_sinks.h
+[92.722s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/sink-inl.h
+[92.722s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/basic_file_sink.h
+[92.722s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/dist_sink.h
+[92.723s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/ostream_sink.h
+[92.723s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/tcp_sink.h
+[92.723s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/ansicolor_sink-inl.h
+[92.724s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/daily_file_sink.h
+[92.724s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/base_sink-inl.h
+[92.724s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/ringbuffer_sink.h
+[92.724s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/basic_file_sink-inl.h
+[92.725s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/base_sink.h
+[92.725s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/rotating_file_sink.h
+[92.725s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/wincolor_sink.h
+[92.725s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/stdout_sinks.h
+[92.725s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/stdout_sinks-inl.h
+[92.725s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/rotating_file_sink-inl.h
+[92.725s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/sinks/stdout_color_sinks.h
+[92.726s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/logger.h
+[92.726s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/stopwatch.h
+[92.726s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/version.h
+[92.726s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/tweakme.h
+[92.726s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/async.h
+[92.726s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/pattern_formatter.h
+[92.726s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt
+[92.727s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/compile.h
+[92.727s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bin_to_hex.h
+[92.727s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/xchar.h
+[92.727s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled
+[92.728s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/compile.h
+[92.728s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/core.h
+[92.728s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/xchar.h
+[92.728s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/ranges.h
+[92.728s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/format-inl.h
+[92.729s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/format.h
+[92.729s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/color.h
+[92.729s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/os.h
+[92.729s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/args.h
+[92.730s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/chrono.h
+[92.730s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/locale.h
+[92.730s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/printf.h
+[92.730s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/bundled/ostream.h
+[92.731s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/chrono.h
+[92.731s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/fmt.h
+[92.732s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/fmt/ostr.h
+[92.732s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/async_logger-inl.h
+[92.732s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/spdlog-inl.h
+[92.732s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/common-inl.h
+[92.733s] -- Installing: /home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/include/spdlog/common.h
+[92.735s] Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent

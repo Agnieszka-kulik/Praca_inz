@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from px4_msgs/msg/SurfaceVehicleThrustSetpoint.msg
+// generated code does not contain a copyright notice
+
+
+module px4_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Surface Vehicle Thrust Setpoint" "\n"
+      "" "\n"
+      "Normalized thrust setpoint for surface vehicles, on land or on water (rovers, boats)." "\n"
+      "Published by the speed controllers of rover_ackermann, rover_differential and rover_mecanum," "\n"
+      "which turn surface_vehicle_speed_setpoint into it, and by their manual, acro, stabilized and" "\n"
+      "manual parking modes directly from the sticks. Can be sent from ROS 2 over uXRCE-DDS" "\n"
+      "(/fmu/in/surface_vehicle_thrust_setpoint)." "\n"
+      "The actuator controllers of these modules turn it into motor commands (actuator_motors).")
+    struct SurfaceVehicleThrustSetpoint {
+      @verbatim (language="comment", text=
+        "Time since system start")
+      @unit (value="us")
+      uint64 timestamp;
+
+      @verbatim (language="comment", text=
+        "[-] [@range -1 (Backwards), 1 (Forwards)] [@frame Body] Normalized thrust setpoint along the body X axis")
+      float x;
+
+      @verbatim (language="comment", text=
+        "[-] [@range -1 (Left), 1 (Right)] [@frame Body] [@invalid NaN If not omnidirectional] Omnidirectional vehicles only: Normalized thrust setpoint along the body Y axis")
+      float y;
+    };
+  };
+};

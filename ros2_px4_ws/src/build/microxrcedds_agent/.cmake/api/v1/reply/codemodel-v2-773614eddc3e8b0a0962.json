@@ -1,0 +1,70 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-a3023e89b8d243738382.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "microxrcedds_agent",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "MicroXRCEAgent::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MicroXRCEAgent-Release-f9db2395e245a6b60f2a.json",
+					"name" : "MicroXRCEAgent",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microxrcedds_agent::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microxrcedds_agent-Release-1a14ccb8ee5c30feea9b.json",
+					"name" : "microxrcedds_agent",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent",
+		"source" : "/home/user_linux/praca_inz/ros2_px4_ws/src/Micro-XRCE-DDS-Agent"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

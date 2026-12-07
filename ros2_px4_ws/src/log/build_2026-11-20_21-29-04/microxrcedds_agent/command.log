@@ -1,0 +1,4 @@
+Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent -- -j8 -l8
+Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent -- -j8 -l8
+Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent
+Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent

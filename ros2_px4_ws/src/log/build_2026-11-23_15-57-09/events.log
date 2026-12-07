@@ -1,0 +1,127 @@
+[0.000000] (-) TimerEvent: {}
+[0.003775] (-) JobUnselected: {'identifier': 'example_executor_with_multiple_modes_cpp'}
+[0.003932] (-) JobUnselected: {'identifier': 'example_global_navigation_cpp'}
+[0.004239] (-) JobUnselected: {'identifier': 'example_local_navigation_cpp'}
+[0.004282] (-) JobUnselected: {'identifier': 'example_mode_fw_attitude_cpp'}
+[0.004310] (-) JobUnselected: {'identifier': 'example_mode_goto_cpp'}
+[0.004335] (-) JobUnselected: {'identifier': 'example_mode_goto_global_cpp'}
+[0.004356] (-) JobUnselected: {'identifier': 'example_mode_goto_py'}
+[0.004377] (-) JobUnselected: {'identifier': 'example_mode_manual_cpp'}
+[0.004397] (-) JobUnselected: {'identifier': 'example_mode_mission_cpp'}
+[0.004417] (-) JobUnselected: {'identifier': 'example_mode_rtl_replacement_cpp'}
+[0.004438] (-) JobUnselected: {'identifier': 'example_mode_vtol_cpp'}
+[0.004459] (-) JobUnselected: {'identifier': 'example_mode_with_executor_cpp'}
+[0.004479] (-) JobUnselected: {'identifier': 'example_mode_with_rclpy_py'}
+[0.004554] (-) JobUnselected: {'identifier': 'example_rover_velocity_mode_cpp'}
+[0.005816] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.006127] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.006236] (-) JobUnselected: {'identifier': 'px4_ros2_cpp'}
+[0.006339] (-) JobUnselected: {'identifier': 'px4_ros2_py'}
+[0.006440] (drone_controller) JobQueued: {'identifier': 'drone_controller', 'dependencies': OrderedDict({'px4_msgs': '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs'})}
+[0.006569] (drone_controller) JobStarted: {'identifier': 'drone_controller'}
+[0.099136] (-) TimerEvent: {}
+[0.199743] (-) TimerEvent: {}
+[0.304922] (-) TimerEvent: {}
+[0.405430] (-) TimerEvent: {}
+[0.505995] (-) TimerEvent: {}
+[0.607516] (-) TimerEvent: {}
+[0.710192] (-) TimerEvent: {}
+[0.811316] (-) TimerEvent: {}
+[0.911846] (-) TimerEvent: {}
+[1.012299] (-) TimerEvent: {}
+[1.114174] (-) TimerEvent: {}
+[1.214652] (-) TimerEvent: {}
+[1.315144] (-) TimerEvent: {}
+[1.416096] (-) TimerEvent: {}
+[1.518225] (-) TimerEvent: {}
+[1.618978] (-) TimerEvent: {}
+[1.720984] (-) TimerEvent: {}
+[1.823633] (-) TimerEvent: {}
+[1.924337] (-) TimerEvent: {}
+[2.025047] (-) TimerEvent: {}
+[2.125722] (-) TimerEvent: {}
+[2.228722] (-) TimerEvent: {}
+[2.330174] (-) TimerEvent: {}
+[2.430787] (-) TimerEvent: {}
+[2.531349] (-) TimerEvent: {}
+[2.631929] (-) TimerEvent: {}
+[2.734422] (-) TimerEvent: {}
+[2.837422] (-) TimerEvent: {}
+[2.938276] (-) TimerEvent: {}
+[3.039628] (-) TimerEvent: {}
+[3.140199] (-) TimerEvent: {}
+[3.242063] (-) TimerEvent: {}
+[3.344400] (-) TimerEvent: {}
+[3.445460] (-) TimerEvent: {}
+[3.548778] (-) TimerEvent: {}
+[3.649410] (-) TimerEvent: {}
+[3.749910] (-) TimerEvent: {}
+[3.850538] (-) TimerEvent: {}
+[3.953983] (-) TimerEvent: {}
+[4.054613] (-) TimerEvent: {}
+[4.156868] (-) TimerEvent: {}
+[4.257278] (-) TimerEvent: {}
+[4.358380] (-) TimerEvent: {}
+[4.464138] (-) TimerEvent: {}
+[4.564919] (-) TimerEvent: {}
+[4.665347] (-) TimerEvent: {}
+[4.765859] (-) TimerEvent: {}
+[4.869177] (-) TimerEvent: {}
+[4.969895] (-) TimerEvent: {}
+[5.070788] (-) TimerEvent: {}
+[5.171468] (-) TimerEvent: {}
+[5.274261] (-) TimerEvent: {}
+[5.276814] (drone_controller) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'user_linux', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LIBGL_ALWAYS_SOFTWARE': '1', 'LD_LIBRARY_PATH': '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'WT_PROFILE_ID': '{bb449f6f-bc6e-5f2b-8e27-2d085fb28a6b}', 'HOME': '/home/user_linux', 'OLDPWD': '/home/user_linux', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'user_linux', 'NAME': 'DESKTOP-ULESQN6', 'WSL_INTEROP': '/run/WSL/21145_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/user_linux/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/MATLAB/R2025b/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/user/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/user/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/user/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/user/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin:/mnt/c/Users/user/AppData/Roaming/npm:/mnt/c/Users/user/AppData/Local/PowerToys/DSCModules/:/mnt/c/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/mnt/c/Users/user/AppData/Local/GitHubDesktop/bin:/snap/bin', 'WT_SESSION': '606b7a6e-aa35-4668-b15a-10ce90220956', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'GZ_IP': '127.0.0.1', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller', 'QT_QPA_PLATFORM': 'wayland', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages:/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}, 'shell': False}
+[5.376318] (-) TimerEvent: {}
+[5.480983] (-) TimerEvent: {}
+[5.582296] (-) TimerEvent: {}
+[5.693638] (-) TimerEvent: {}
+[5.795574] (-) TimerEvent: {}
+[5.896197] (-) TimerEvent: {}
+[6.002324] (-) TimerEvent: {}
+[6.104191] (-) TimerEvent: {}
+[6.212429] (-) TimerEvent: {}
+[6.315641] (-) TimerEvent: {}
+[6.416389] (-) TimerEvent: {}
+[6.517003] (-) TimerEvent: {}
+[6.617561] (-) TimerEvent: {}
+[6.718753] (-) TimerEvent: {}
+[6.819220] (-) TimerEvent: {}
+[6.919827] (-) TimerEvent: {}
+[6.945955] (drone_controller) StdoutLine: {'line': b'running develop\n'}
+[7.020272] (-) TimerEvent: {}
+[7.122819] (-) TimerEvent: {}
+[7.225426] (-) TimerEvent: {}
+[7.326963] (-) TimerEvent: {}
+[7.433083] (-) TimerEvent: {}
+[7.533604] (-) TimerEvent: {}
+[7.635100] (-) TimerEvent: {}
+[7.742694] (-) TimerEvent: {}
+[7.843758] (-) TimerEvent: {}
+[7.944298] (-) TimerEvent: {}
+[7.964344] (drone_controller) StdoutLine: {'line': b'running egg_info\n'}
+[8.044497] (-) TimerEvent: {}
+[8.045341] (drone_controller) StdoutLine: {'line': b'writing drone_controller.egg-info/PKG-INFO\n'}
+[8.047290] (drone_controller) StdoutLine: {'line': b'writing dependency_links to drone_controller.egg-info/dependency_links.txt\n'}
+[8.048342] (drone_controller) StdoutLine: {'line': b'writing entry points to drone_controller.egg-info/entry_points.txt\n'}
+[8.049164] (drone_controller) StdoutLine: {'line': b'writing requirements to drone_controller.egg-info/requires.txt\n'}
+[8.050013] (drone_controller) StdoutLine: {'line': b'writing top-level names to drone_controller.egg-info/top_level.txt\n'}
+[8.145800] (-) TimerEvent: {}
+[8.241501] (drone_controller) StdoutLine: {'line': b"reading manifest file 'drone_controller.egg-info/SOURCES.txt'\n"}
+[8.244797] (drone_controller) StdoutLine: {'line': b"writing manifest file 'drone_controller.egg-info/SOURCES.txt'\n"}
+[8.245834] (-) TimerEvent: {}
+[8.347801] (drone_controller) StdoutLine: {'line': b'running build_ext\n'}
+[8.348667] (-) TimerEvent: {}
+[8.350748] (drone_controller) StdoutLine: {'line': b'Creating /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/python3.12/site-packages/drone-controller.egg-link (link to .)\n'}
+[8.352825] (drone_controller) StdoutLine: {'line': b'Installing controller script to /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/lib/drone_controller\n'}
+[8.356773] (drone_controller) StdoutLine: {'line': b'\n'}
+[8.358820] (drone_controller) StdoutLine: {'line': b'Installed /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller\n'}
+[8.359240] (drone_controller) StdoutLine: {'line': b'running symlink_data\n'}
+[8.360790] (drone_controller) StdoutLine: {'line': b'symbolically linking /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/resource/drone_controller -> /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/share/ament_index/resource_index/packages\n'}
+[8.362442] (drone_controller) StdoutLine: {'line': b'symbolically linking /home/user_linux/praca_inz/ros2_px4_ws/src/build/drone_controller/package.xml -> /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/share/drone_controller\n'}
+[8.366412] (drone_controller) StdoutLine: {'line': b'creating /home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/share/drone_controller/config\n'}
+[8.367606] (drone_controller) StderrLine: {'line': b"error: [Errno 2] No such file or directory: '/home/user_linux/praca_inz/ros2_px4_ws/src/install/drone_controller/share/drone_controller/config/controller_params.yaml'\n"}
+[8.450802] (-) TimerEvent: {}
+[8.527290] (drone_controller) CommandEnded: {'returncode': 1}
+[8.529385] (drone_controller) JobEnded: {'identifier': 'drone_controller', 'rc': 1}
+[8.541070] (-) EventReactorShutdown: {}

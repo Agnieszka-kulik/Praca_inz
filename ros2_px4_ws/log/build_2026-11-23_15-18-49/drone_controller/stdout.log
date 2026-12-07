@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/drone_controller/drone_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/drone_controller/drone_controller.egg-info/dependency_links.txt
+writing requirements to ../../build/drone_controller/drone_controller.egg-info/requires.txt
+writing top-level names to ../../build/drone_controller/drone_controller.egg-info/top_level.txt
+reading manifest file '../../build/drone_controller/drone_controller.egg-info/SOURCES.txt'
+writing manifest file '../../build/drone_controller/drone_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+copying drone_controller/yaw_node.py -> /home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller/build/lib/drone_controller
+running install
+running install_lib
+copying /home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller/build/lib/drone_controller/yaw_node.py -> /home/user_linux/praca_inz/ros2_px4_ws/install/drone_controller/lib/python3.12/site-packages/drone_controller
+byte-compiling /home/user_linux/praca_inz/ros2_px4_ws/install/drone_controller/lib/python3.12/site-packages/drone_controller/yaw_node.py to yaw_node.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/user_linux/praca_inz/ros2_px4_ws/install/drone_controller/lib/python3.12/site-packages/drone_controller-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/drone_controller/drone_controller.egg-info to /home/user_linux/praca_inz/ros2_px4_ws/install/drone_controller/lib/python3.12/site-packages/drone_controller-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/user_linux/praca_inz/ros2_px4_ws/build/drone_controller/install.log'

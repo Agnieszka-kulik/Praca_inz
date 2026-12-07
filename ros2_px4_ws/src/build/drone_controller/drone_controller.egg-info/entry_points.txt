@@ -1,0 +1,4 @@
+[console_scripts]
+controller = drone_controller.yaw_node:main
+yaw_node = drone_controller.yaw_node:main
+yaw_plot = drone_controller.yaw_plot_node:main

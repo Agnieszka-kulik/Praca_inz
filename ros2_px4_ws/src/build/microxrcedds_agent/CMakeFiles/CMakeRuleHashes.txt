@@ -1,0 +1,19 @@
+# Hashes of file build rules.
+053b3f78b4a7033bcaddb16025fa479b CMakeFiles/microxrcedds_client-complete
+341f3259b148c85c6faff573f0fca50e CMakeFiles/spdlog-complete
+c4e4b2a8276988deed7df3c2ca5e0d08 microxrcedds_client/src/microxrcedds_client-stamp/microxrcedds_client-build
+ab556e84f57cf2f902e97380ce968610 microxrcedds_client/src/microxrcedds_client-stamp/microxrcedds_client-configure
+fd0a79256484d6f32cd60acd5de67f96 microxrcedds_client/src/microxrcedds_client-stamp/microxrcedds_client-download
+fce50d7862e05c18c893e9042e87647e microxrcedds_client/src/microxrcedds_client-stamp/microxrcedds_client-install
+35499a403d288c43c9d0582386f8d4c9 microxrcedds_client/src/microxrcedds_client-stamp/microxrcedds_client-mkdir
+fda94a86726bb6739fb7bfe223abdf75 microxrcedds_client/src/microxrcedds_client-stamp/microxrcedds_client-patch
+179d545f0c8aba933615f2a9296bea27 spdlog/src/spdlog-stamp/spdlog-build
+e5190e06f1e85094a6341425e3c0cf38 spdlog/src/spdlog-stamp/spdlog-configure
+9d5bc866b6195f5a3a67e12e8a5ffca9 spdlog/src/spdlog-stamp/spdlog-download
+509be4313d6a7e5bc8a9923ad7d7456e spdlog/src/spdlog-stamp/spdlog-install
+c3966a4cc51fbe8b5fa1ae682391d4de spdlog/src/spdlog-stamp/spdlog-mkdir
+cce45be746c827fa7be9f27a3329d40b spdlog/src/spdlog-stamp/spdlog-patch
+ddc4e279cb8db5e6629bc1c41ed7ece2 uagent-prefix/src/uagent-stamp/uagent-download
+2cac4bfe8463efeda0d00b6bf7668436 uagent-prefix/src/uagent-stamp/uagent-mkdir
+66be1f96943ff4dbf1b2210f95586442 uagent-prefix/src/uagent-stamp/uagent-patch
+75268256054f06b9ab0c7e34296fed9f uagent-prefix/src/uagent-stamp/uagent-update

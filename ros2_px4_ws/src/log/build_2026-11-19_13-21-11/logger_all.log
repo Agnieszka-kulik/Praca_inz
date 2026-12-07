@@ -1,0 +1,179 @@
+[0.242s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.242s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x748a40b1d0d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x748a40c453a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x748a40c453a0>>)
+[0.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.298s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.298s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.298s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.298s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/user_linux/praca_inz/ros2_px4_ws/src'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(Micro-XRCE-DDS-Agent) by extensions ['ignore', 'ignore_ament_install']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(Micro-XRCE-DDS-Agent) by extension 'ignore'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(Micro-XRCE-DDS-Agent) by extension 'ignore_ament_install'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(Micro-XRCE-DDS-Agent) by extensions ['colcon_pkg']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(Micro-XRCE-DDS-Agent) by extension 'colcon_pkg'
+[0.335s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting type 'cmake' of package 'Micro-XRCE-DDS-Agent' from colcon.pkg
+[0.335s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting name 'microxrcedds_agent' of package 'Micro-XRCE-DDS-Agent' from colcon.pkg
+[0.335s] DEBUG:colcon.colcon_core.package_identification:Package 'Micro-XRCE-DDS-Agent' with type 'cmake' and name 'microxrcedds_agent'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(px4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(px4_msgs) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(px4_msgs) by extension 'ignore_ament_install'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(px4_msgs) by extensions ['colcon_pkg']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(px4_msgs) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(px4_msgs) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(px4_msgs) by extension 'colcon_meta'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(px4_msgs) by extensions ['ros']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(px4_msgs) by extension 'ros'
+[0.340s] DEBUG:colcon.colcon_core.package_identification:Package 'px4_msgs' with type 'ros.ament_cmake' and name 'px4_msgs'
+[0.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.368s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Updating descriptor of package 'Micro-XRCE-DDS-Agent' from colcon.pkg: {'name': 'microxrcedds_agent', 'type': 'cmake', 'dependencies': ['fastcdr', 'fastrtps'], 'cmake-args': ['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON']}
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_args' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:overwrite package 'microxrcedds_agent' build argument 'cmake_args' from package metadata with '['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON']' (before: 'None')
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_target' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_clean_first' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_force_configure' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'ament_cmake_args' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.370s] DEBUG:colcon.colcon_core.verb:Building package 'microxrcedds_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent', 'merge_install': False, 'path': '/home/user_linux/praca_inz/ros2_px4_ws/src/Micro-XRCE-DDS-Agent', 'symlink_install': False, 'test_result_base': None}
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_args' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_target' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.371s] DEBUG:colcon.colcon_core.verb:Building package 'px4_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs', 'merge_install': False, 'path': '/home/user_linux/praca_inz/ros2_px4_ws/src/px4_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.371s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.372s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.373s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user_linux/praca_inz/ros2_px4_ws/src/Micro-XRCE-DDS-Agent'
+[0.377s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.378s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.386s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user_linux/praca_inz/ros2_px4_ws/src/px4_msgs' with build type 'ament_cmake'
+[0.386s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user_linux/praca_inz/ros2_px4_ws/src/px4_msgs'
+[0.386s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.409s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user_linux/praca_inz/ros2_px4_ws/src/Micro-XRCE-DDS-Agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent
+[0.415s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_msgs -- -j8 -l8
+[5.387s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_msgs -- -j8 -l8
+[5.405s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_msgs
+[6.897s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_msgs)
+[6.898s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/src/build/px4_msgs
+[6.901s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs' for CMake module files
+[6.902s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs' for CMake config files
+[6.909s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'cmake_prefix_path')
+[6.909s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.dsv'
+[6.910s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.sh'
+[6.911s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib'
+[6.911s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'ld_library_path_lib')
+[6.912s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.dsv'
+[6.912s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.sh'
+[6.913s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/bin'
+[6.913s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib/pkgconfig/px4_msgs.pc'
+[6.915s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib/python3.12/site-packages'
+[6.916s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'pythonpath')
+[6.916s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/pythonpath.dsv'
+[6.916s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/pythonpath.sh'
+[6.918s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/bin'
+[6.918s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/package.dsv'
+[6.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/package.sh'
+[6.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/package.bash'
+[6.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/package.zsh'
+[6.921s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/colcon-core/packages/px4_msgs)
+[6.922s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_msgs)
+[6.922s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs' for CMake module files
+[6.923s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs' for CMake config files
+[6.931s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'cmake_prefix_path')
+[6.931s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.dsv'
+[6.932s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.sh'
+[6.933s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib'
+[6.933s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'ld_library_path_lib')
+[6.933s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.dsv'
+[6.933s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.sh'
+[6.934s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/bin'
+[6.934s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib/pkgconfig/px4_msgs.pc'
+[6.934s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/lib/python3.12/site-packages'
+[6.934s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'pythonpath')
+[6.935s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/pythonpath.dsv'
+[6.935s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/hook/pythonpath.sh'
+[6.936s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/bin'
+[6.936s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/package.dsv'
+[6.937s] INFO:colcon.colcon_core.shell:Creating package script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/package.sh'
+[6.937s] INFO:colcon.colcon_core.shell:Creating package script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/package.bash'
+[6.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/px4_msgs/package.zsh'
+[6.938s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user_linux/praca_inz/ros2_px4_ws/src/install/px4_msgs/share/colcon-core/packages/px4_msgs)
+[7.701s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user_linux/praca_inz/ros2_px4_ws/src/Micro-XRCE-DDS-Agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent
+[7.702s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent -- -j8 -l8
+[89.159s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent -- -j8 -l8
+[89.161s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent
+[89.306s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microxrcedds_agent)
+[89.307s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user_linux/praca_inz/ros2_px4_ws/src/build/microxrcedds_agent
+[89.307s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent' for CMake module files
+[89.308s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent' for CMake config files
+[89.308s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'cmake_prefix_path')
+[89.308s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.dsv'
+[89.310s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.sh'
+[89.310s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib'
+[89.310s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'ld_library_path_lib')
+[89.311s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.dsv'
+[89.311s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.sh'
+[89.311s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/bin'
+[89.311s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'path')
+[89.311s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.dsv'
+[89.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.sh'
+[89.312s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/pkgconfig/microxrcedds_agent.pc'
+[89.313s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/lib/python3.12/site-packages'
+[89.313s] Level 1:colcon.colcon_core.environment:checking '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/bin'
+[89.313s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'pythonscriptspath')
+[89.313s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.dsv'
+[89.314s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.sh'
+[89.315s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/package.dsv'
+[89.315s] INFO:colcon.colcon_core.shell:Creating package script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/package.sh'
+[89.316s] INFO:colcon.colcon_core.shell:Creating package script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/package.bash'
+[89.316s] INFO:colcon.colcon_core.shell:Creating package script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/microxrcedds_agent/package.zsh'
+[89.317s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user_linux/praca_inz/ros2_px4_ws/src/install/microxrcedds_agent/share/colcon-core/packages/microxrcedds_agent)
+[89.318s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[89.319s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[89.319s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[89.320s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[89.328s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[89.328s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[89.328s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[89.340s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[89.340s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/local_setup.sh'
+[89.341s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user_linux/praca_inz/ros2_px4_ws/src/install/_local_setup_util_sh.py'
+[89.343s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/setup.sh'
+[89.344s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/local_setup.bash'
+[89.344s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/setup.bash'
+[89.345s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/local_setup.zsh'
+[89.346s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user_linux/praca_inz/ros2_px4_ws/src/install/setup.zsh'

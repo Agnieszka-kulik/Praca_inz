@@ -1,0 +1,48 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from px4_msgs/msg/SurfaceVehiclePositionSetpoint.msg
+// generated code does not contain a copyright notice
+
+
+module px4_msgs {
+  module msg {
+    typedef float float__2[2];
+    @verbatim (language="comment", text=
+      "Surface Vehicle Position Setpoint" "\n"
+      "" "\n"
+      "Position setpoint consumed by the position controllers of rover_ackermann, rover_differential" "\n"
+      "and rover_mecanum, which turn it into surface_vehicle_speed_setpoint and" "\n"
+      "surface_vehicle_attitude_setpoint." "\n"
+      "Published by the manual (position), auto and offboard drive modes of rover_ackermann," "\n"
+      "rover_differential and rover_mecanum, and can be sent from ROS 2 over uXRCE-DDS" "\n"
+      "(/fmu/in/surface_vehicle_position_setpoint)." "\n"
+      "The rover follows the desired track from start_ned to target_ned. To control the course over ground" "\n"
+      "instead, publish surface_vehicle_course_setpoint; the position controller follows whichever" "\n"
+      "of the two was published most recently.")
+    struct SurfaceVehiclePositionSetpoint {
+      @verbatim (language="comment", text=
+        "Time since system start")
+      @unit (value="us")
+      uint64 timestamp;
+
+      @verbatim (language="comment", text=
+        "[m] [@range -inf, inf] [@frame NED] [@invalid NaN No target; the position controller stays idle] Target position")
+      float__2 target_ned;
+
+      @verbatim (language="comment", text=
+        "[m] [@range -inf, inf] [@frame NED] [@invalid NaN Defaults to the vehicle position when the setpoint is received] Start position of the desired track towards target_ned")
+      float__2 start_ned;
+
+      @verbatim (language="comment", text=
+        "[m/s] [@range -inf, inf] [@invalid NaN Defaults to maximum speed] Cruising speed; a negative value drives the rover in reverse (rear first) towards target_ned")
+      float cruising_speed;
+
+      @verbatim (language="comment", text=
+        "[m/s] [@range 0, inf] [@invalid NaN Defaults to 0] Speed magnitude to arrive at the target with, independent of the direction of travel")
+      float arrival_speed;
+
+      @verbatim (language="comment", text=
+        "[rad] [@range -pi, pi] [@frame NED] [@invalid NaN Not considered] Currently unused. Only for omnidirectional vehicles: vehicle yaw during travel.")
+      float yaw;
+    };
+  };
+};

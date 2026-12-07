@@ -1,0 +1,47 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from px4_msgs/msg/SurfaceVehicleSpeedStatus.msg
+// generated code does not contain a copyright notice
+
+
+module px4_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Surface Vehicle Speed Status" "\n"
+      "" "\n"
+      "Status of the speed controller of surface vehicles, on land or on water (rovers, boats)." "\n"
+      "Published by the speed controllers of rover_ackermann, rover_differential and rover_mecanum" "\n"
+      "while they track surface_vehicle_speed_setpoint, for logging and tuning." "\n"
+      "Not consumed by other modules.")
+    struct SurfaceVehicleSpeedStatus {
+      @verbatim (language="comment", text=
+        "Time since system start")
+      @unit (value="us")
+      uint64 timestamp;
+
+      @verbatim (language="comment", text=
+        "[m/s] [@range -inf (Backwards), inf (Forwards)] [@frame Body] Measured speed along the body X axis")
+      float measured_speed_body_x;
+
+      @verbatim (language="comment", text=
+        "[m/s] [@range -inf (Backwards), inf (Forwards)] [@frame Body] Speed setpoint along the body X axis that is being tracked (Applied slew rates)")
+      float adjusted_speed_body_x_setpoint;
+
+      @verbatim (language="comment", text=
+        "[@range -1, 1] Integral of the PID for the closed loop controller of the speed along the body X axis")
+      @unit (value="-")
+      float pid_thrust_body_x_integral;
+
+      @verbatim (language="comment", text=
+        "[m/s] [@range -inf (Left), inf (Right)] [@frame Body] [@invalid NaN If not omnidirectional] Omnidirectional vehicles only: Measured speed along the body Y axis")
+      float measured_speed_body_y;
+
+      @verbatim (language="comment", text=
+        "[m/s] [@range -inf (Left), inf (Right)] [@frame Body] [@invalid NaN If not omnidirectional] Omnidirectional vehicles only: Speed setpoint along the body Y axis that is being tracked (Applied slew rates)")
+      float adjusted_speed_body_y_setpoint;
+
+      @verbatim (language="comment", text=
+        "[-] [@range -1, 1] [@invalid NaN If not omnidirectional] Omnidirectional vehicles only: Integral of the PID for the closed loop controller of the speed along the body Y axis")
+      float pid_thrust_body_y_integral;
+    };
+  };
+};
